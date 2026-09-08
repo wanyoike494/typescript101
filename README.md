@@ -1,2 +1,2 @@
-# typescript101
-A repo for learning Typescript
+# typescript
+This repository contains alot of Typescript code. We doing this for WDA Project
